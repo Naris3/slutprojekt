@@ -1,0 +1,206 @@
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    font-style: arial;
+    font-size: large;
+}
+.mainmenu {
+    display: flex;
+    background-color:white;
+    color: #377e24;
+    margin: 0px;
+    padding: 0 10px;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid rgb(67, 213, 18);
+    width: 100%;
+}
+.mainmenu li {
+    font-size: 22px;
+    text-align: center;
+    padding: 15px;
+}
+.mainmenu a{
+    text-decoration: none;
+    color: black;
+}
+.startpage {
+    display: flex;
+    min-height: 500px;
+}
+.startpage img{
+    width: 100%;
+}
+.startpagetext{
+    width: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px;
+    background-color: white;
+    font-size: large;
+}
+
+h2{
+    text-align: center;
+    color: black;
+    background-color:#8CCF7A;
+    padding: 10px;
+    margin: 10px;
+}
+
+.tjanstA{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+.ett{
+    justify-content: center;
+    margin: 2px;
+    padding: 5px;
+}
+.tjanstAB{
+    position: relative;
+    width: 100%;
+    padding-top: 75%;
+    overflow: hidden;
+}
+.tjanstAB img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center;
+    display: block;
+}
+
+@media (max-width: 520px) {
+  .tjanstAB { grid-template-columns: 1fr; }
+      .omoss {
+        grid-template-columns: 1fr;
+    }
+
+    .omossin img,
+    .omossin iframe {
+        height: 300px;
+    }
+
+}
+
+.tjanst{
+    display: grid;
+    grid-template-columns: repeat(1, 3fr);
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.tjanstB{
+    padding: 0;
+    text-align: center;
+}
+.tjanstB p{
+    text-align: left;
+}
+.tjanstB img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover; 
+    object-position: center;
+    display: block;
+}
+.O{
+    text-align: center;
+    color: rgb(56, 165, 19);
+}
+.omoss{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    width: 100%;
+    height: auto;
+    gap: 10px;
+margin: 20px auto;
+}
+.omossin{
+    margin: 10px;
+    align-items: center;
+    align-content: center;
+}
+.omossin img,iframe{
+    width: 100%;
+    height: 400px;
+    object-fit: cover; 
+    object-position: center;
+    display: block;
+}
+.omossin p{
+    line-height: 1.6;
+    align-items: center;
+}
+
+.innehall{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+    
+}
+.tj{
+    justify-items: center;
+}
+.oin{
+    text-align: center;
+    border: 1px  rgb(67, 213, 18);
+    border-radius: 20px ;
+    background-color: #f8f2e7;
+}
+.kon img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+#box {
+    width: 100%;
+    display: grid;
+    gap: 40px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.kontakta {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.footer {
+    background-color: #F5EAD6;
+    color: #1F3B1F;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    border-top: 4px solid #8FD96B;
+    box-sizing: border-box;
+    margin: 4px 0;
+}
+
+#skick{
+    font-size: large;
+}
+.footer-links a {
+    color: #1F3B1F;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.mainmenu a:hover{
+    color: #65e625;
+}
+.footer-links a:hover {
+    text-decoration: underline;
+}
